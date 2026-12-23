@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <filter id="wash" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+    <filter id="washFine" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b23a2b" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#b23a2b" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#b23a2b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-60 510C170 402 350 514 546 398S890 220 1260 292" stroke="#d7c7a2" stroke-width="150" opacity=".055" filter="url(#wash)"/>
+    <path d="M-40 610C196 552 368 628 580 516s332-188 680-122" stroke="#d7c7a2" stroke-width="70" opacity=".045" filter="url(#washFine)"/>
+    <path d="M-80 250C130 168 268 252 470 198S840 60 1260 150" stroke="#d7c7a2" stroke-width="32" opacity=".055" filter="url(#washFine)"/>
+    <path d="M-20 298C180 230 314 288 520 230s398-120 736-58" stroke="url(#red)" stroke-width="1.2" opacity=".7"/>
+    <path d="M180 462c92-28 156-28 240 2" stroke="#d7c7a2" stroke-width="1" opacity=".14" filter="url(#washFine)"/>
+  </g>
+</svg>

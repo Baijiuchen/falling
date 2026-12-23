@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" role="img" aria-label="月下群山、古塔与飞鸟">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060809"/>
+      <stop offset=".35" stop-color="#0a0f10"/>
+      <stop offset=".62" stop-color="#111819"/>
+      <stop offset=".82" stop-color="#0e1415"/>
+      <stop offset="1" stop-color="#07090a"/>
+    </linearGradient>
+    <linearGradient id="horizonHaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4b48f" stop-opacity="0"/>
+      <stop offset=".62" stop-color="#b9ad8c" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#b9ad8c" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ebd6ac" stop-opacity=".27"/>
+      <stop offset=".3" stop-color="#d3ba88" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#d3ba88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx=".36" cy=".3" r=".86">
+      <stop offset="0" stop-color="#fff9ea"/>
+      <stop offset=".42" stop-color="#eedbb5"/>
+      <stop offset=".8" stop-color="#c8ad7d"/>
+      <stop offset="1" stop-color="#9a7f56"/>
+    </radialGradient>
+    <radialGradient id="moonVeil" cx=".38" cy=".28" r=".8">
+      <stop offset="0" stop-color="#fffdf5" stop-opacity="0"/>
+      <stop offset=".75" stop-color="#fff5df" stop-opacity="0"/>
+      <stop offset=".93" stop-color="#f1dfb9" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#d7bd8d" stop-opacity=".35"/>
+    </radialGradient>
+    <linearGradient id="farRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334342"/>
+      <stop offset=".26" stop-color="#223030"/>
+      <stop offset=".64" stop-color="#131b1c"/>
+      <stop offset="1" stop-color="#0a0e0f"/>
+    </linearGradient>
+    <linearGradient id="midRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172323"/>
+      <stop offset=".45" stop-color="#0e1516"/>
+      <stop offset="1" stop-color="#070a0b"/>
+    </linearGradient>
+    <linearGradient id="nearRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1213"/>
+      <stop offset="1" stop-color="#050707"/>
+    </linearGradient>
+    <linearGradient id="frontRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070a0b"/>
+      <stop offset="1" stop-color="#040505"/>
+    </linearGradient>
+    <linearGradient id="slash" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cc4030" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#cc4030" stop-opacity=".5"/>
+      <stop offset=".68" stop-color="#e25c45" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#cc4030" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050708" stop-opacity=".92"/>
+      <stop offset=".36" stop-color="#050708" stop-opacity=".36"/>
+      <stop offset=".68" stop-color="#050708" stop-opacity="0"/>
+      <stop offset="1" stop-color="#050708" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".6" stop-color="#090b0c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#090b0c" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="ridgeLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6d1a6" stop-opacity=".19"/>
+      <stop offset=".5" stop-color="#d4bd91" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#d4bd91" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurCloud" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="blurMist" x="-30%" y="-120%" width="160%" height="340%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="blurGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="blurMoon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect y="300" width="1600" height="460" fill="url(#horizonHaze)"/>
+
+  <g fill="#d8c6a1">
+    <circle cx="236" cy="154" r="1.1" opacity=".5"/>
+    <circle cx="388" cy="92" r=".9" opacity=".38"/>
+    <circle cx="586" cy="186" r="1.2" opacity=".4"/>
+    <circle cx="716" cy="86" r="1" opacity=".5"/>
+    <circle cx="862" cy="164" r=".9" opacity=".35"/>
+    <circle cx="972" cy="96" r="1.1" opacity=".4"/>
+    <circle cx="1348" cy="116" r="1.2" opacity=".45"/>
+    <circle cx="1470" cy="214" r=".9" opacity=".35"/>
+    <circle cx="1532" cy="96" r="1" opacity=".38"/>
+    <circle cx="112" cy="308" r=".8" opacity=".3"/>
+    <circle cx="670" cy="296" r=".8" opacity=".28"/>
+    <circle cx="760" cy="240" r=".7" opacity=".3"/>
+  </g>
+
+  <circle cx="1118" cy="226" r="340" fill="url(#moonGlow)"/>
+  <circle cx="1118" cy="226" r="113" fill="url(#moon)"/>
+  <circle cx="1118" cy="226" r="113" fill="url(#moonVeil)"/>
+  <g fill="#9d8560" opacity=".1" filter="url(#blurMoon)">
+    <ellipse cx="1082" cy="196" rx="24" ry="13" transform="rotate(-18 1082 196)"/>
+    <ellipse cx="1142" cy="258" rx="31" ry="16" transform="rotate(14 1142 258)"/>
+    <ellipse cx="1168" cy="176" rx="10" ry="7"/>
+  </g>
+  <circle cx="1118" cy="226" r="114.5" fill="none" stroke="#f0deb9" stroke-opacity=".18" stroke-width=".8"/>
+
+  <g fill="#070a0b" filter="url(#blurCloud)">
+    <path d="M762 203c72-29 154-27 222-7 64 19 124 15 170 4 50-12 108-17 174 1 66 19 114 17 176 2-40 33-114 42-190 35-70-6-124 5-190 14-74 10-162 1-214-10-58-14-112-13-148-39z" opacity=".58"/>
+    <path d="M926 308c52-18 102-18 156-7 52 11 98 7 146-5 68-17 124-9 178 9-66 23-142 29-214 23-68-6-123 5-182 10-45 4-73-3-84-30z" opacity=".28"/>
+  </g>
+
+  <g stroke-linecap="round" fill="none">
+    <path d="M1584 48L1060 572" stroke="#c23d2d" stroke-width="9" opacity=".1" filter="url(#blurGlow)"/>
+    <path d="M1584 48L1060 572" stroke="url(#slash)" stroke-width="1.35" opacity=".55"/>
+    <path d="M1450 42l-28 35" stroke="#d34734" stroke-width="1.05" opacity=".32"/>
+  </g>
+
+  <g fill="none" stroke="#c3b18f" stroke-width="1.7" stroke-linecap="round" opacity=".4">
+    <path d="M772 294c6-7 12-7 18-1 6-6 12-5 18 1"/>
+    <path d="M834 262c4-5 8-5 12 0 4-4 8-4 12 0"/>
+    <path d="M688 322c3-4 6-4 9 0 3-3 6-3 9 0"/>
+    <path d="M874 310c3-4 6-4 9 0 3-3 6-3 9 0"/>
+  </g>
+
+  <path d="M-20 655C40 640 80 621 130 610c16-5 32-22 50-28 14-4 20 16 32 6l38-40c12-13 30-38 50-47 11-4 17 11 30 15 20 6 30-16 50-4 20 13 40 42 68 52 30 11 62 26 90 24 28-2 46-32 74-48 12-7 22 8 38 8 22 0 38-34 54-26 18 8 31 38 56 60 30 27 64 10 86-16 14-16 28-6 48 16 36 42 90 54 130 36 30-14 52-38 78-40 20-2 36 18 58 34 28 20 60 16 88-3 24-17 46-37 70-31 24 6 40 32 70 48 30 16 72 6 106-12 26-14 50-14 86 0h34v380H-20V655z" fill="url(#farRidge)"/>
+  <path d="M-20 655C40 640 80 621 130 610c16-5 32-22 50-28 14-4 20 16 32 6l38-40c12-13 30-38 50-47 11-4 17 11 30 15 20 6 30-16 50-4 20 13 40 42 68 52 30 11 62 26 90 24 28-2 46-32 74-48 12-7 22 8 38 8 22 0 38-34 54-26 18 8 31 38 56 60 30 27 64 10 86-16 14-16 28-6 48 16 36 42 90 54 130 36 30-14 52-38 78-40 20-2 36 18 58 34 28 20 60 16 88-3 24-17 46-37 70-31 24 6 40 32 70 48 30 16 72 6 106-12 26-14 50-14 86 0h34" fill="none" stroke="url(#ridgeLight)" stroke-width="1.2"/>
+
+  <g fill="#c9c4b4" opacity=".075" filter="url(#blurMist)">
+    <ellipse cx="380" cy="665" rx="500" ry="34"/>
+    <ellipse cx="1210" cy="698" rx="520" ry="38"/>
+  </g>
+
+  <path d="M-20 772c60-20 110-12 160-37 40-19 75-50 115-65 17-6 33 10 50 20 25 15 45 10 70-15 23-23 45-35 70-21 25 14 35 56 65 74 35 22 75-2 102-24 24-20 48-14 74 6 30 24 56 40 94 34 35-6 62-32 96-40 26-6 52 8 78 30 28 24 62 36 96 22 30-12 54-42 90-50 28-6 52 14 80 32 30 20 64 22 94 2 26-18 50-38 82-32 28 6 50 30 80 42 34 14 74-2 124-20h40v270H-20V772z" fill="url(#midRidge)"/>
+  <path d="M-20 772c60-20 110-12 160-37 40-19 75-50 115-65 17-6 33 10 50 20 25 15 45 10 70-15 23-23 45-35 70-21 25 14 35 56 65 74 35 22 75-2 102-24 24-20 48-14 74 6 30 24 56 40 94 34 35-6 62-32 96-40 26-6 52 8 78 30 28 24 62 36 96 22 30-12 54-42 90-50 28-6 52 14 80 32 30 20 64 22 94 2 26-18 50-38 82-32 28 6 50 30 80 42 34 14 74-2 124-20h40" fill="none" stroke="url(#ridgeLight)" stroke-width="1"/>
+
+  <!-- 远塔：立在中景山脊之上 -->
+  <g transform="translate(918 596)" fill="#070b0b">
+    <path d="M-1.8 4h3.6v20h-3.6z"/>
+    <circle cx="0" cy="22" r="2.4"/>
+    <path d="M-28 27C-18 21-8 20 0 23 8 20 18 21 28 27 18 31 8 30 0 29 8 30 18 31 28 27Z"/>
+    <rect x="-8.5" y="28.5" width="17" height="17"/>
+    <path d="M-39 49C-25 43-12 42 0 45 12 42 25 43 39 49 25 54 12 53 0 52-12 53-25 54-39 49Z"/>
+    <rect x="-11.5" y="51" width="23" height="19"/>
+    <path d="M-50 75C-32 68-16 67 0 70 16 67 32 68 50 75 32 80 16 79 0 78-16 79-32 80-50 75Z"/>
+    <rect x="-14.5" y="77" width="29" height="20"/>
+    <path d="M-64 102C-42 94-20 93 0 96 20 93 42 94 64 102 42 108 20 107 0 106-20 107-42 108-64 102Z"/>
+    <path d="M-19 76h4v10h-4zM15 76h4v10h-4z" fill="#c59a5a" opacity=".35"/>
+    <path d="M-17 49h3.5v8h-3.5zM13.5 49h3.5v8h-3.5z" fill="#c59a5a" opacity=".25"/>
+  </g>
+
+  <g fill="#c9c4b4" opacity=".065" filter="url(#blurMist)">
+    <ellipse cx="680" cy="766" rx="470" ry="29"/>
+    <ellipse cx="1270" cy="812" rx="500" ry="32"/>
+  </g>
+
+  <path d="M-20 886c96-18 176-10 252-40 52-21 90-35 136-15 48 20 78 4 124-16 54-24 104-14 162 12 52 24 100 40 156 22 56-18 100-48 154-54 52-6 98 22 152 48 48 24 106 26 156 4 48-20 94-54 146-62 44-6 92 18 160 24h40v188H-20V886z" fill="url(#nearRidge)"/>
+  <path d="M-20 886c96-18 176-10 252-40 52-21 90-35 136-15 48 20 78 4 124-16 54-24 104-14 162 12 52 24 100 40 156 22 56-18 100-48 154-54 52-6 98 22 152 48 48 24 106 26 156 4 48-20 94-54 146-62 44-6 92 18 160 24h40" fill="none" stroke="url(#ridgeLight)" stroke-width=".9" opacity=".75"/>
+
+  <!-- 山脊小树 -->
+  <g fill="#070a0b" opacity=".9">
+    <path d="M276 803l5-24 3 14 4-19 4 19 3-11 6 21z" transform="rotate(2 276 803)"/>
+    <path d="M296 800l4-19 3 12 3-15 4 15 3-9 5 16z"/>
+    <path d="M1044 782l5-22 3 13 4-18 4 18 3-10 6 19z"/>
+    <path d="M1063 785l4-17 3 10 3-14 4 14 2-8 5 15z"/>
+    <path d="M1360 782l4-18 3 11 3-15 4 15 3-9 5 16z"/>
+  </g>
+
+  <g fill="#c9c4b4" opacity=".055" filter="url(#blurMist)">
+    <ellipse cx="530" cy="852" rx="560" ry="30"/>
+    <ellipse cx="1250" cy="888" rx="500" ry="26"/>
+  </g>
+
+  <path d="M-20 968c140-24 260-11 390-3 160 11 280-30 440-34 190-4 320 34 480 24 150-10 270-46 370-52v107H-20V968z" fill="url(#frontRidge)"/>
+  <rect width="1600" height="1000" fill="url(#vignette)"/>
+  <rect y="600" width="1600" height="400" fill="url(#bottomFade)"/>
+</svg>
